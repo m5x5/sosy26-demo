@@ -4,5 +4,8 @@
   },
   "dependencies": {
     "@solid/community-server": "^7.1.9"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
